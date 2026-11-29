@@ -1,0 +1,146 @@
+SQL CAPSTONE PROJECT AND INTERVIEW PRACTICE
+
+A. Prepare Your SQL Workspace
+[ ] Review your Day 31–37 SQL assignments and identify the concepts you have practised.
+[ ] Continue using MySQL and your `student_analysis_db` database.
+[ ] Create a separate database named `student_analytics_capstone` for this final SQL project.
+[ ] Create these files: `day38_schema_and_sample_data.sql`, `day38_analysis_queries.sql`, `day38_views_and_routines.sql`, `day38_interview_questions.sql` and `day38_project_report.txt`.
+[ ] Do not delete or overwrite your earlier practice database.
+
+B. Capstone Scenario — Student Analytics System
+A training institute wants to analyse student admissions, course enrollments, academic performance and fee payments. Build a relational database and answer business questions using SQL.
+[ ] Create `students` with student ID, full name, email, city and registration date.
+[ ] Create `courses` with course ID, course name, category and course fee.
+[ ] Create `enrollments` with enrollment ID, student ID, course ID, enrollment date and enrollment status.
+[ ] Create `assessments` with assessment ID, enrollment ID, assessment name, maximum marks and obtained marks.
+[ ] Create `payments` with payment ID, enrollment ID, amount paid, payment date and payment method.
+[ ] Define primary keys and suitable foreign keys.
+[ ] Apply NOT NULL, UNIQUE, DEFAULT and CHECK constraints where appropriate.
+[ ] Insert at least 15 students, 5 courses, 20 enrollments, 30 assessment records and 20 payment records.
+[ ] Include different cities, courses, enrollment statuses and payment situations in the sample data.
+[ ] Verify table structures and record counts.
+
+C. Basic SQL Analysis
+[ ] Display all students from a selected city.
+[ ] Find students registered within a selected date range.
+[ ] Display courses ordered by course fee.
+[ ] Find the highest and lowest course fees.
+[ ] Display enrollments with a selected status.
+[ ] Find students whose names match a search pattern.
+[ ] Display the 5 most recently registered students.
+[ ] Find students who do not have any enrollment records.
+
+D. Aggregate Functions and Grouped Analysis
+[ ] Calculate the total number of students.
+[ ] Calculate average, highest and lowest course fee.
+[ ] Count enrollments for each course.
+[ ] Calculate total payments received for each course.
+[ ] Calculate average assessment percentage for each course.
+[ ] Count enrollments by status.
+[ ] Display courses with more than a selected number of enrollments using HAVING.
+[ ] Compare WHERE and HAVING with suitable examples.
+
+E. JOINs and Subqueries
+[ ] Use INNER JOIN to display student names with their enrolled course names.
+[ ] Use LEFT JOIN to find students who have no enrollments.
+[ ] Join students, enrollments and courses to create an enrollment report.
+[ ] Join enrollments with assessments to display student performance.
+[ ] Join enrollments with payments to display payment history.
+[ ] Use a subquery to find students whose assessment percentage is above the overall average.
+[ ] Use a subquery to find courses with fees above the average course fee.
+[ ] Use EXISTS to find students who have at least one enrollment.
+[ ] Use NOT EXISTS to find students who have no payment records.
+[ ] Find students whose performance is above their course average.
+
+F. Views, Indexes and Query Optimization
+[ ] Create `student_enrollment_report` with student and course information.
+[ ] Create `course_performance_summary` with enrollment count and average assessment percentage.
+[ ] Create `student_payment_summary` with total payments made by each student.
+[ ] Create suitable indexes for frequently filtered or joined columns.
+[ ] Use SHOW INDEX to inspect the indexes.
+[ ] Use EXPLAIN on at least 3 analysis queries.
+[ ] Record what the execution plan indicates before and after adding a suitable index.
+[ ] Explain why indexes should be selected based on query patterns, not added to every column.
+
+G. Stored Procedures, Functions and Triggers
+[ ] Create `GetStudentEnrollments` accepting a student ID and returning their enrollments.
+[ ] Create `GetCourseSummary` accepting a course ID and returning enrollment and performance information.
+[ ] Create `CalculateAssessmentPercentage` to calculate percentage safely from obtained and maximum marks.
+[ ] Use the function in a SELECT query.
+[ ] Create an audit table to record payment insert events.
+[ ] Create an AFTER INSERT trigger on payments to record payment ID, enrollment ID, amount and event time.
+[ ] Insert a test payment and verify that the audit record is created.
+[ ] Explain the purpose of each routine and trigger.
+
+H. Transaction Practical
+[ ] Start a transaction to insert a payment record and update a related fee balance or payment summary record.
+[ ] Commit the transaction and verify the saved changes.
+[ ] Repeat with test data and use ROLLBACK to undo the changes.
+[ ] Demonstrate SAVEPOINT and ROLLBACK TO SAVEPOINT.
+[ ] Explain how transactions help prevent incomplete payment operations.
+[ ] Use InnoDB tables for transaction exercises.
+
+I. Business Questions — Final Analysis
+[ ] Which course has the highest number of enrollments?
+[ ] Which course has the highest average assessment percentage?
+[ ] Which city has the largest number of registered students?
+[ ] How many students have no enrollments?
+[ ] Which students have an assessment percentage above the overall average?
+[ ] Which students have pending or incomplete payments?
+[ ] What is the total payment amount collected?
+[ ] Which course has the highest total payment collection?
+[ ] Which students have enrolled in more than one course?
+[ ] Which course has the highest number of completed enrollments?
+[ ] Which students have not made any payment?
+[ ] What is the average assessment percentage for each course?
+
+J. SQL Interview Practice
+Write the SQL query and a short explanation for each:
+[ ] Find the second-highest course fee.
+[ ] Find duplicate email addresses.
+[ ] Find the third-highest assessment score.
+[ ] Find records that exist in one table but not another.
+[ ] Find the number of students in each city.
+[ ] Find the top 3 students by average assessment percentage.
+[ ] Explain DELETE, TRUNCATE and DROP.
+[ ] Explain WHERE and HAVING.
+[ ] Explain INNER JOIN and LEFT JOIN.
+[ ] Explain primary key and foreign key.
+[ ] Explain a view and a table.
+[ ] Explain a stored procedure and a function.
+[ ] Explain what an index does and when it is useful.
+[ ] Explain ACID properties.
+[ ] Explain database normalization.
+[ ] Explain UNION and UNION ALL.
+[ ] Explain RANK(), DENSE_RANK() and ROW_NUMBER().
+[ ] Write a window-function query to rank students by assessment percentage.
+
+K. Final Project Report
+[ ] Write an introduction describing the institute and database purpose.
+[ ] Include an ER diagram or clear explanation of table relationships.
+[ ] Document tables, primary keys, foreign keys and important constraints.
+[ ] Include the 12 business questions and their SQL queries.
+[ ] Include important query outputs and explain the insights.
+[ ] Document the views, indexes, procedures, function and trigger created.
+[ ] Include screenshots of table structures, JOIN results, grouped analysis, views and EXPLAIN output.
+[ ] Write a conclusion describing what the institute can learn from the analysis.
+
+REQUIRED FILE STRUCTURE
+
+SQL_Data_Analysis/
+|
+|-- Day38/
+    |-- day38_schema_and_sample_data.sql
+    |-- day38_analysis_queries.sql
+    |-- day38_views_and_routines.sql
+    |-- day38_interview_questions.sql
+    |-- day38_project_report.txt
+    |-- screenshots/
+        |-- database_tables.png
+        |-- table_relationships.png
+        |-- join_analysis.png
+        |-- aggregate_analysis.png
+        |-- views_output.png
+        |-- explain_query_plan.png
+        |-- procedure_function_trigger.png
+        |-- final_business_report.png
