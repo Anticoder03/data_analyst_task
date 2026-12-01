@@ -1,0 +1,106 @@
+INTRODUCTION TO POWER BI AND DATA IMPORT
+
+A. Prepare Your Power BI Workspace
+[ ] Install Power BI Desktop if it is not already installed.
+[ ] Open Power BI Desktop and explore the main interface.
+[ ] Identify Report, Table/Data and Model views.
+[ ] Locate the Data, Visualizations and Filters panes.
+[ ] Create a folder named `Day39_PowerBI`.
+[ ] Create `day39_powerbi_notes.txt`.
+[ ] Prepare a small sample student dataset in CSV or Excel format.
+[ ] Keep an unchanged copy of the original dataset.
+
+B. Understand Power BI
+[ ] Learn what Power BI is and how it is used in data analysis and business intelligence.
+[ ] Understand the difference between Power BI Desktop and Power BI Service.
+[ ] Learn the workflow: connect to data, transform data, build a model, create visuals and publish a report.
+[ ] Identify the purpose of Power Query Editor, the Data Model, report pages, visuals and filters.
+[ ] Write a short explanation of each Power BI component in your notes.
+
+C. Import Data into Power BI
+[ ] Select Get Data and import a student dataset from a CSV file.
+[ ] Import a second dataset from an Excel workbook.
+[ ] Preview the data before loading it.
+[ ] Select the appropriate worksheet or table from the Excel file.
+[ ] Load both datasets.
+[ ] Verify that the imported tables appear in the Data pane.
+[ ] Save the project as `Day39_Student_Analysis.pbix`.
+
+D. Explore Imported Data
+[ ] Open Data view and inspect the imported student table.
+[ ] Check column names and sample records.
+[ ] Identify text, whole number, decimal number, date and percentage columns.
+[ ] Check whether dates and numeric values have been interpreted correctly.
+[ ] Identify missing values and duplicate records.
+[ ] Check whether student IDs are consistently formatted.
+[ ] Write at least 5 observations about the imported dataset.
+
+E. Introduction to Power Query Editor
+[ ] Select Transform Data to launch Power Query Editor.
+[ ] Explore the Queries pane, data preview and Query Settings pane.
+[ ] Rename a query using a meaningful name.
+[ ] Rename at least 3 columns to clear, readable names.
+[ ] Remove one unnecessary column from a query.
+[ ] Change a column to the correct data type.
+[ ] Filter records using a column filter.
+[ ] Sort a column in ascending and descending order.
+[ ] Review the Applied Steps pane and understand that transformations are recorded as steps.
+[ ] Select Close & Apply and verify the updated data in Power BI.
+
+F. Create a Basic Report
+[ ] Switch to Report view.
+[ ] Add a Table visual showing student name, city, course and marks.
+[ ] Add a Card visual showing total student count.
+[ ] Add a Bar or Column Chart showing student count by course.
+[ ] Add a Pie or Donut Chart showing students by fee status.
+[ ] Add a Slicer for course.
+[ ] Add a Slicer for city.
+[ ] Give each visual a clear title.
+[ ] Arrange the visuals neatly on the report canvas.
+[ ] Test the slicers and observe how visuals respond.
+
+G. Save and Document Your Work
+[ ] Save the file as `Day39_Student_Analysis.pbix`.
+[ ] Export the report to PDF if the option is available in your environment.
+[ ] Capture screenshots of imported data, Power Query transformations and the report page.
+[ ] Write a short summary of what you learned.
+[ ] Record data import or transformation issues and how you resolved them.
+
+H. Practical Questions
+[ ] What is Power BI?
+[ ] What is the difference between Power BI Desktop and Power BI Service?
+[ ] What is Power Query?
+[ ] What is the purpose of Report view?
+[ ] What is the purpose of Data view?
+[ ] What is the purpose of Model view?
+[ ] What is the difference between loading and transforming data?
+[ ] What is a visual in Power BI?
+[ ] What is a slicer?
+[ ] Why is choosing the correct data type important?
+[ ] What is the Applied Steps pane?
+[ ] What is a PBIX file?
+
+I. Final Submission Checklist
+[ ] Submit `Day39_Student_Analysis.pbix`.
+[ ] Submit `day39_powerbi_notes.txt`.
+[ ] Include the sample CSV or Excel dataset used.
+[ ] Include screenshots of imported tables and Power Query Editor.
+[ ] Include a screenshot of the completed basic report page.
+[ ] Ensure slicers work and visuals display correct values.
+[ ] Organize all files in the required folder.
+
+REQUIRED FILE STRUCTURE
+
+Data_Analysis_Training/
+|
+|-- Day39_PowerBI/
+    |-- Day39_Student_Analysis.pbix
+    |-- day39_powerbi_notes.txt
+    |-- dataset/
+    |   |-- students.csv
+    |   |-- courses.xlsx
+    |-- screenshots/
+        |-- powerbi_interface.png
+        |-- imported_data.png
+        |-- power_query_editor.png
+        |-- basic_report.png
