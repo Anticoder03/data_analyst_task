@@ -1,0 +1,107 @@
+POWER QUERY DATA CLEANING AND TRANSFORMATION
+
+A. OBJECTIVE
+[ ] Learn how to clean and transform raw data using Power Query Editor.
+[ ] Prepare a reliable dataset that can be used to create Power BI reports.
+[ ] Keep the original source data unchanged.
+
+B. PREPARE YOUR PROJECT
+[ ] Open the Power BI Desktop project created on Day 39.
+[ ] If you do not have a suitable dataset, create or use a student dataset with these columns:
+    Student_ID, Student_Name, Gender, Age, City, Course, Enrollment_Date,
+    Attendance_Percentage, Marks, Fee_Status.
+[ ] Make a copy of the raw dataset and keep it unchanged.
+[ ] Open Home > Transform data to launch Power Query Editor.
+[ ] Save your Power BI project as:
+    Day40_PowerQuery_Cleaning_StudentName.pbix
+
+C. EXPLORE POWER QUERY EDITOR
+[ ] Identify the Queries pane, Data Preview, Query Settings and Applied Steps.
+[ ] Rename your query to Cleaned_Student_Data.
+[ ] Review every column and identify incorrect, inconsistent or missing values.
+[ ] Check the data type assigned to each column.
+
+D. CLEAN COLUMN NAMES AND TEXT
+[ ] Rename unclear column headings so they are readable and consistent.
+[ ] Remove unnecessary spaces from Student_Name, City, Course and Fee_Status using Transform > Format > Trim.
+[ ] Apply Clean to text columns where hidden or non-printing characters may exist.
+[ ] Standardize text casing where appropriate, for example Proper Case for names and consistent casing for cities and courses.
+[ ] Correct inconsistent category labels such as 'paid', 'Paid ' and 'PAID' so they use one standard value.
+[ ] Do not change valid names or categories without a reason.
+
+E. HANDLE MISSING AND DUPLICATE DATA
+[ ] Find blank or null values in each column.
+[ ] Decide how to handle missing values based on the column:
+    - Student_ID: investigate; do not invent an ID.
+    - Student_Name: investigate or flag the record.
+    - Age, Marks and Attendance_Percentage: retain as null or flag for review if the correct value is unknown.
+    - City, Course and Fee_Status: investigate and standardize when the correct value is available.
+[ ] Remove rows only when they are confirmed to be invalid or exact duplicates.
+[ ] Use Remove Duplicates on Student_ID only after confirming Student_ID should be unique.
+[ ] Record how many rows were removed or flagged and why.
+
+F. FIX DATA TYPES AND VALUES
+[ ] Set Student_ID, Student_Name, Gender, City, Course and Fee_Status to Text.
+[ ] Set Age and Marks to Whole Number.
+[ ] Set Attendance_Percentage to Decimal Number or Percentage, depending on the source format.
+[ ] Set Enrollment_Date to Date.
+[ ] Check for conversion errors and correct the source values where possible.
+[ ] Check that Marks are within the expected range of 0–100.
+[ ] Check that Attendance_Percentage is within the expected range of 0–100.
+[ ] Flag invalid values instead of silently changing them.
+
+G. TRANSFORM THE DATA
+[ ] Use Replace Values to correct at least two known inconsistent category values.
+[ ] Use Split Column on a practice copy of a combined text column, if your dataset contains one.
+[ ] Use Add Column > Conditional Column to create a Performance_Status column:
+    - Marks greater than or equal to 75: Excellent
+    - Marks greater than or equal to 40 and below 75: Pass
+    - Marks below 40: Needs Improvement
+    - Missing or invalid marks: Review
+[ ] Create a Fee_Category column or standardize Fee_Status if needed.
+[ ] Sort the cleaned data by Student_ID.
+[ ] Review the Applied Steps pane and rename important steps so they are understandable.
+
+H. VALIDATE THE CLEANED DATA
+[ ] Compare the raw and cleaned row counts.
+[ ] Confirm Student_ID has no unintended duplicates.
+[ ] Confirm required columns have the correct data types.
+[ ] Check that no unexpected conversion errors remain.
+[ ] Check marks and attendance values for invalid ranges.
+[ ] Confirm that valid source records have not been accidentally removed.
+[ ] Create a short cleaning log listing each issue, the action taken and the result.
+
+I. LOAD AND VERIFY
+[ ] Select Home > Close & Apply.
+[ ] Return to Power BI Desktop and inspect the loaded table.
+[ ] Confirm the Performance_Status column appears correctly.
+[ ] Create a simple table visual showing Student_ID, Student_Name, Course, Marks and Performance_Status.
+[ ] Create a card visual showing the total number of student records.
+[ ] Save the PBIX file.
+
+J. REFLECTION
+[ ] Write answers to these questions in day40_cleaning_notes.txt:
+    1. What is Power Query, and why is it useful?
+    2. What is the difference between null and an empty text value?
+    3. Why should you check data types before loading data?
+    4. What is the purpose of Applied Steps?
+    5. Why should you avoid deleting records just because some values are missing?
+    6. Which cleaning step had the biggest impact on your dataset?
+    7. What checks did you perform to make sure the cleaned data is reliable?
+
+K. REQUIRED SUBMISSION STRUCTURE
+
+Day40_PowerQuery/
+    Day40_PowerQuery_Cleaning_StudentName.pbix
+    raw_student_data.csv
+    day40_cleaning_notes.txt
+    day40_cleaning_log.txt
+    screenshots/
+        power_query_editor.png
+        renamed_and_typed_columns.png
+        text_cleaning.png
+        missing_and_duplicate_review.png
+        conditional_column.png
+        applied_steps.png
+        final_loaded_table.png
+        report_visuals.png
