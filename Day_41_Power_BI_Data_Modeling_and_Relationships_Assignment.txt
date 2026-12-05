@@ -1,0 +1,120 @@
+POWER BI DATA MODELING AND RELATIONSHIPS
+
+C. UNDERSTAND DATA MODELING CONCEPTS
+[ ] Explain what a data model is.
+[ ] Identify the difference between a table, row, column and relationship.
+[ ] Explain primary keys and foreign keys using your student dataset.
+[ ] Understand one-to-one (1:1), one-to-many (1:*), many-to-one (*:1) and many-to-many (*:*) cardinality.
+[ ] Understand single and both-direction cross-filtering.
+[ ] Learn why a star schema is commonly used in analytical models.
+
+D. CREATE SEPARATE TABLES
+Create these tables from your cleaned student data. Use Power Query's Reference or Duplicate options where appropriate.
+
+[ ] Students table:
+    Student_ID, Student_Name, Gender, Age, City
+
+[ ] Courses table:
+    Course_ID, Course_Name, Course_Category
+
+[ ] Enrollments table:
+    Enrollment_ID, Student_ID, Course_ID, Enrollment_Date,
+    Attendance_Percentage, Marks, Fee_Status
+
+[ ] Ensure Students contains one row per Student_ID.
+[ ] Ensure Courses contains one row per Course_ID.
+[ ] Ensure Enrollments contains the student-course records.
+[ ] If Course_ID or Enrollment_ID does not exist, create stable IDs in Power Query.
+[ ] Do not generate a new random ID every time the report refreshes.
+[ ] Remove unnecessary repeated descriptive data from Enrollments.
+[ ] Set the correct data type for every key and descriptive column.
+[ ] Select Close & Apply when the tables are ready.
+
+E. BUILD RELATIONSHIPS
+[ ] Open Model view in Power BI Desktop.
+[ ] Create a one-to-many relationship from Students[Student_ID] to Enrollments[Student_ID].
+[ ] Create a one-to-many relationship from Courses[Course_ID] to Enrollments[Course_ID].
+[ ] Use single-direction filtering from Students and Courses to Enrollments.
+[ ] Confirm relationship columns have matching data types.
+[ ] Check that columns on the one-side contain unique values.
+[ ] Confirm there are no unexpected blank or unmatched keys.
+[ ] Avoid many-to-many relationships unless there is a clear reason.
+[ ] Arrange tables neatly so the model is easy to understand.
+
+F. VALIDATE YOUR MODEL
+[ ] Check that each Students[Student_ID] appears only once in Students.
+[ ] Check that each Courses[Course_ID] appears only once in Courses.
+[ ] Check that every Enrollments[Student_ID] exists in Students.
+[ ] Check that every Enrollments[Course_ID] exists in Courses.
+[ ] Investigate unmatched keys instead of deleting records without review.
+[ ] Confirm that one student can have multiple enrollment records if the dataset supports it.
+[ ] Confirm that one course can be linked to multiple enrollment records.
+[ ] Take a screenshot of the completed Model view.
+
+G. TEST RELATIONSHIPS WITH REPORT VISUALS
+Create a report page named Model_Validation.
+
+[ ] Add a table visual with Student_Name, Course_Name, Marks and Attendance_Percentage.
+[ ] Add a bar chart showing the number of enrollments by Course_Name.
+[ ] Add a bar chart showing average Marks by Course_Name.
+[ ] Add a slicer for City.
+[ ] Add a slicer for Course_Name.
+[ ] Select different slicer values and verify that visuals respond correctly.
+[ ] Confirm student and course names appear correctly through the relationships.
+[ ] If a visual shows unexpected blanks or totals, investigate the model before changing the visual.
+
+H. INTRODUCTION TO MEASURES
+Create these basic DAX measures in a suitable table:
+
+Total Students = DISTINCTCOUNT(Students[Student_ID])
+
+Total Enrollments = COUNTROWS(Enrollments)
+
+Average Marks = AVERAGE(Enrollments[Marks])
+
+Average Attendance = AVERAGE(Enrollments[Attendance_Percentage])
+
+[ ] Create all four measures using Modeling > New measure.
+[ ] Format Average Marks and Average Attendance appropriately.
+[ ] Add each measure to a Card visual.
+[ ] Test whether card values change when using the City and Course slicers.
+[ ] Write one sentence explaining the difference between a measure and a calculated column.
+
+I. MINI-PROJECT — STUDENT DATA MODEL
+[ ] Include the Students, Courses and Enrollments tables.
+[ ] Create the required one-to-many relationships.
+[ ] Use clear table and column names.
+[ ] Add the four DAX measures.
+[ ] Create a report page with at least four visuals and two slicers.
+[ ] Verify that slicers filter the report correctly.
+[ ] Write a short explanation of the model and its relationships.
+
+J. REFLECTION
+Answer these questions in day41_modeling_notes.txt:
+
+1. What is data modeling in Power BI?
+2. What is the difference between a primary key and a foreign key?
+3. What does one-to-many cardinality mean?
+4. Why should dimension tables have unique key values?
+5. What is cross-filter direction?
+6. What is a star schema?
+7. What is the difference between a measure and a calculated column?
+8. What problems can occur when relationships are incorrect?
+9. How did you verify that your relationships work?
+
+K. REQUIRED SUBMISSION STRUCTURE
+
+Day41_PowerBI_Data_Modeling/
+    Day41_Data_Modeling_StudentName.pbix
+    day41_modeling_notes.txt
+    day41_data_model_validation.txt
+    screenshots/
+        students_table.png
+        courses_table.png
+        enrollments_table.png
+        model_relationships.png
+        relationship_properties.png
+        model_validation_report.png
+        dax_measures.png
+        slicer_filter_test.png
+
