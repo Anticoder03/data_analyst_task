@@ -1,0 +1,93 @@
+Day 42 — DAX Fundamentals: Calculated Columns, Measures and Basic Functions
+
+Assignment prepared
+
+Today's goal is to learn DAX and use it to create meaningful calculations for your Student Analytics Report.
+
+  Assignment topics
+
+- Introduction to Data Analysis Expressions (DAX).
+- Calculated columns vs. measures.
+- Row context and filter context.
+- Aggregation functions:  SUM ,  AVERAGE ,  MIN ,  MAX .
+- Counting functions:  COUNTROWS ,  DISTINCTCOUNT .
+- Conditional functions:  IF ,  SWITCH ,  CALCULATE .
+- Safe calculations using  DIVIDE .
+- Interactive report creation using DAX.
+
+  Practical tasks
+
+A. Create calculated columns
+
+- Create  Performance_Status  using marks.
+- Create  Attendance_Status  using attendance percentage.
+- Create  Fee_Status_Label  to handle missing fee statuses.
+- Verify the results against individual student records.
+
+B. Create DAX measures
+
+Create these measures:
+
+   
+Total Students =
+DISTINCTCOUNT(Students[Student_ID])
+
+Total Enrollments =
+COUNTROWS(Enrollments)
+
+Average Marks =
+AVERAGE(Enrollments[Marks])
+
+Highest Marks =
+MAX(Enrollments[Marks])
+
+Lowest Marks =
+MIN(Enrollments[Marks])
+
+Total Marks =
+SUM(Enrollments[Marks])
+   
+
+C. Conditional calculations
+
+   
+Excellent Enrollments =
+CALCULATE(
+    COUNTROWS(Enrollments),
+    Enrollments[Performance_Status] = "Excellent"
+)
+
+Passed Enrollments =
+CALCULATE(
+    COUNTROWS(Enrollments),
+    Enrollments[Performance_Status] IN {"Excellent", "Pass"}
+)
+
+Low Attendance Enrollments =
+CALCULATE(
+    COUNTROWS(Enrollments),
+    Enrollments[Attendance_Status] = "Low Attendance"
+)
+
+Pass Percentage =
+DIVIDE(
+    [Passed Enrollments],
+    [Total Enrollments],
+    0
+)
+   
+
+- Test every measure.
+- Format Pass Percentage as a percentage.
+- Check how the results change with report filters.
+
+D. Build your DAX report
+
+- Add cards for total students, enrollments and average marks.
+- Add cards for highest and lowest marks.
+- Add a Pass Percentage card.
+- Create a bar chart for average marks by course.
+- Create a chart showing enrollments by performance status.
+- Add a student performance table.
+- Add City and Course slicers.
+- Test all slicers.
