@@ -1,0 +1,176 @@
+Intermediate DAX: CALCULATE, Filter Functions and Time Intelligence
+Today's assignment focuses on writing more powerful DAX calculations, controlling filter context, and analyzing student performance across different periods.
+Assignment topics
+- Understanding CALCULATE() in depth.
+- Filter functions: FILTER(), ALL(), REMOVEFILTERS() and ALLEXCEPT().
+- Context transition basics.
+- Creating dynamic measures.
+- Time intelligence fundamentals.
+- Date tables and calendar functions.
+- Mini-project: Dynamic Student Performance Analysis.
+Practical tasks
+A. Understand CALCULATE()
+- [ ] Revise the CALCULATE() function from Day 42.
+- [ ] Create a measure for average marks of students who passed.
+- [ ] Create a measure for average marks of students who failed.
+- [ ] Calculate total fee-paid enrollments.
+- [ ] Calculate average attendance for a selected course.
+- [ ] Test each measure using slicers.
+Example:
+Passed Average Marks =
+CALCULATE(
+    AVERAGE(Enrollments[Marks]),
+    Enrollments[Marks] >= 40
+)
+
+
+B. Learn DAX filter functions
+- [ ] Practice FILTER().
+- [ ] Practice ALL().
+- [ ] Practice REMOVEFILTERS().
+- [ ] Practice ALLEXCEPT().
+- [ ] Understand how these functions affect report filters.
+Create these measures:
+Overall Average Marks =
+CALCULATE(
+    [Average Marks],
+    REMOVEFILTERS(Courses)
+)
+
+
+Marks Above 75 =
+CALCULATE(
+    COUNTROWS(Enrollments),
+    FILTER(
+        Enrollments,
+        Enrollments[Marks] > 75
+    )
+)
+
+
+Course Percentage =
+DIVIDE(
+    [Total Enrollments],
+    CALCULATE(
+        [Total Enrollments],
+        REMOVEFILTERS(Courses)
+    ),
+    0
+)
+
+
+- [ ] Test the measures using Course and City slicers.
+- [ ] Explain why Overall Average Marks ignores course filters but can still respond to other filters.
+C. Create a proper Date Table
+- [ ] Create a separate Date table using DAX.
+- [ ] Include Date, Year, Month Number, Month Name, Quarter and Year-Month.
+- [ ] Mark the Date table as the official date table.
+- [ ] Create a relationship between Date[Date] and Enrollments[Enrollment_Date].
+- [ ] Ensure the relationship uses compatible date data types.
+Example:
+Date =
+CALENDAR(
+    MIN(Enrollments[Enrollment_Date]),
+    MAX(Enrollments[Enrollment_Date])
+)
+
+
+Create calculated columns:
+Year = YEAR('Date'[Date])
+
+Month Number = MONTH('Date'[Date])
+
+Month Name = FORMAT('Date'[Date], "MMMM")
+
+Quarter = "Q" & FORMAT('Date'[Date], "Q")
+
+Year Month = FORMAT('Date'[Date], "YYYY-MM")
+
+
+D. Introduction to Time Intelligence
+- [ ] Understand TOTALYTD().
+- [ ] Understand SAMEPERIODLASTYEAR().
+- [ ] Understand DATEADD().
+- [ ] Understand DATESMTD().
+Create these measures:
+YTD Enrollments =
+TOTALYTD(
+    [Total Enrollments],
+    'Date'[Date]
+)
+
+
+Previous Year Enrollments =
+CALCULATE(
+    [Total Enrollments],
+    SAMEPERIODLASTYEAR('Date'[Date])
+)
+
+
+Previous Period Enrollments =
+CALCULATE(
+    [Total Enrollments],
+    DATEADD('Date'[Date], -1, MONTH)
+)
+
+
+MTD Enrollments =
+CALCULATE(
+    [Total Enrollments],
+    DATESMTD('Date'[Date])
+)
+
+
+- [ ] Test the measures using a date slicer.
+- [ ] Understand that time intelligence requires suitable date coverage and a valid Date table.
+- [ ] If your dataset spans only one year, explain why previous-year results may be blank.
+E. Build your Dynamic DAX Dashboard
+Create a new report page named Advanced_DAX_Analysis.
+- [ ] Add cards for Total Enrollments, Average Marks and Pass Percentage.
+- [ ] Add a chart showing enrollments by month.
+- [ ] Add a chart comparing current and previous period enrollments.
+- [ ] Add a chart showing average marks by course.
+- [ ] Add a City slicer.
+- [ ] Add a Course slicer.
+- [ ] Add a Date slicer.
+- [ ] Test how your DAX measures respond to different filters.
+- [ ] Give every visual a meaningful title.
+F. DAX Practice Questions
+- [ ] 1. Calculate the average marks of students who scored at least 60.
+- [ ] 2. Calculate the total enrollments while ignoring course filters.
+- [ ] 3. Calculate the percentage contribution of each course to total enrollments.
+- [ ] 4. Count students with attendance below 75%.
+- [ ] 5. Calculate year-to-date enrollments.
+- [ ] 6. Calculate previous-month enrollments.
+- [ ] 7. Calculate previous-year enrollments.
+- [ ] 8. Calculate the average marks while preserving the City filter but removing the Course filter.
+- [ ] 9. Explain the difference between ALL() and REMOVEFILTERS().
+- [ ] 10. Explain why a time-intelligence measure may return blank.
+G. Reflection
+Answer these questions in day43_dax_notes.txt:
+1. What is the purpose of CALCULATE()?
+2. What is the difference between FILTER() and CALCULATE()?
+3. What does REMOVEFILTERS() do?
+4. What is the purpose of ALLEXCEPT()?
+5. What is context transition?
+6. Why do we need a Date table?
+7. What is time intelligence in Power BI?
+8. What is the difference between YTD and MTD?
+9. What does SAMEPERIODLASTYEAR() calculate?
+10. How do slicers influence DAX calculations?
+Required submission structure
+Day43_Advanced_DAX/
+│
+├── Day43_Advanced_DAX_StudentName.pbix
+├── day43_dax_notes.txt
+├── day43_practice_answers.txt
+│
+└── screenshots/
+    ├── calculate_measures.png
+    ├── filter_functions.png
+    ├── date_table.png
+    ├── date_relationship.png
+    ├── time_intelligence.png
+    ├── advanced_dax_dashboard.png
+    └── slicer_testing.png
+
