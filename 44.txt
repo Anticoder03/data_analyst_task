@@ -1,0 +1,120 @@
+Power BI Interactive Dashboards: Drill-Through, Tooltips and Bookmarks
+Today's assignment focuses on making Power BI reports interactive and professional. You'll learn how users can explore data instead of just viewing static charts.
+Assignment topics
+- Interactive report design
+- Drill-down and drill-through
+- Report page tooltips
+- Bookmarks and buttons
+- Sync slicers
+- Edit interactions
+- Dynamic report navigation
+- Mini-project: Interactive Student Analytics Dashboard
+Practical tasks
+A. Prepare your project
+- [ ] Open your Day 43 Power BI project.
+- [ ] Save a separate copy as Day44_Interactive_Dashboard_StudentName.pbix.
+- [ ] Review your existing student analytics report.
+- [ ] Create these report pages:
+  - Overview
+  - Course Analysis
+  - Student Details
+  - Performance Analysis
+B. Learn drill-down and drill-through
+- [ ] Understand the difference between drill-down and drill-through.
+- [ ] Create a hierarchy using Year, Quarter, Month and Date.
+- [ ] Add the hierarchy to a line chart.
+- [ ] Test drill-down and drill-up.
+- [ ] Create a Student Details drill-through page.
+- [ ] Add Student_ID, Student_Name, Course_Name, Marks and Attendance_Percentage.
+- [ ] Configure Student_ID as a drill-through field.
+- [ ] Test drill-through by right-clicking a student in a source visual.
+C. Create report page tooltips
+- [ ] Create a new page named Student_Tooltip.
+- [ ] Enable Tooltip page information.
+- [ ] Set the page size to Tooltip.
+- [ ] Add Student_Name, Course_Name, Marks and Attendance_Percentage.
+- [ ] Add a small performance indicator.
+- [ ] Assign this tooltip page to an appropriate student visual.
+- [ ] Hover over different data points and verify the tooltip.
+D. Work with bookmarks
+- [ ] Understand how bookmarks capture report views and states.
+- [ ] Create a bookmark named Overview_View.
+- [ ] Create another bookmark named Course_View.
+- [ ] Create a third bookmark named Performance_View.
+- [ ] Add buttons to switch between these views.
+- [ ] Test every bookmark button.
+- [ ] Understand the difference between Data, Display and Current Page bookmark settings.
+E. Configure slicers and interactions
+- [ ] Add City, Course and Performance Status slicers.
+- [ ] Use Sync Slicers to synchronize the City slicer across report pages.
+- [ ] Open Edit Interactions.
+- [ ] Configure which visuals should respond to each slicer.
+- [ ] Test filtering across all report pages.
+- [ ] Confirm that slicers do not unintentionally hide important information.
+F. Create navigation buttons
+- [ ] Add a Home button to each report page.
+- [ ] Add navigation buttons for Course Analysis and Performance Analysis.
+- [ ] Configure page navigation actions.
+- [ ] Add a Back button to the Student Details drill-through page.
+- [ ] Use meaningful button labels and consistent formatting.
+- [ ] Test every navigation button.
+G. Mini-project — Interactive Student Analytics Dashboard
+Build a complete interactive dashboard with these requirements:
+
+Overview page
+- [ ] Total Students card.
+- [ ] Total Enrollments card.
+- [ ] Average Marks card.
+- [ ] Pass Percentage card.
+- [ ] Enrollment distribution by course.
+Course Analysis page
+- [ ] Average marks by course.
+- [ ] Enrollment count by course.
+- [ ] Course performance comparison.
+- [ ] Course and City slicers.
+Student Details page
+- [ ] Student information table.
+- [ ] Student-level drill-through.
+- [ ] Performance and attendance details.
+- [ ] Back navigation button.
+Performance Analysis page
+- [ ] Performance status distribution.
+- [ ] Attendance analysis.
+- [ ] Marks distribution.
+- [ ] Interactive report navigation.
+Final interaction requirements
+- [ ] At least one drill-down hierarchy.
+- [ ] At least one drill-through page.
+- [ ] At least one report page tooltip.
+- [ ] At least three bookmarks.
+- [ ] At least three navigation buttons.
+- [ ] At least two synchronized slicers.
+- [ ] Test all interactions before submission.
+H. Reflection
+Answer these questions in day44_interactive_dashboard_notes.txt:
+1. What is the difference between drill-down and drill-through?
+2. What is a report page tooltip?
+3. What is the purpose of bookmarks?
+4. What is the difference between a bookmark and a page navigation button?
+5. What does Sync Slicers do?
+6. What is Edit Interactions?
+7. How can drill-through help users analyze individual records?
+8. Why should dashboards have consistent navigation?
+9. What are the advantages of interactive dashboards?
+10. Which interaction was the most difficult to configure?
+Required submission structure
+Day44_Interactive_Dashboard/
+│
+├── Day44_Interactive_Dashboard_StudentName.pbix
+├── day44_interactive_dashboard_notes.txt
+├── day44_testing_report.txt
+│
+└── screenshots/
+    ├── overview_page.png
+    ├── course_analysis.png
+    ├── student_details_drillthrough.png
+    ├── tooltip_page.png
+    ├── bookmark_navigation.png
+    ├── synced_slicers.png
+    ├── edit_interactions.png
+    └── final_dashboard.png
