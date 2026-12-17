@@ -1,0 +1,108 @@
+Power BI Dashboard Design, Data Storytelling and Publishing Reports
+Today's assignment focuses on turning analytical reports into professional dashboards that communicate insights clearly and help people make decisions.
+Assignment topics
+- Professional dashboard design principles
+- Data storytelling and analytical insights
+- Choosing the right visualizations
+- KPI cards and conditional formatting
+- Dashboard layout, alignment and consistency
+- Power BI themes and formatting
+- Publishing reports to Power BI Service
+- Sharing and exporting reports
+- Mini-project: Professional Student Analytics Dashboard
+Practical tasks
+A. Dashboard design fundamentals
+- [ ] Understand the difference between a report and a dashboard.
+- [ ] Learn visual hierarchy and dashboard layout principles.
+- [ ] Understand when to use bar charts, line charts, tables, cards and matrices.
+- [ ] Learn how to avoid unnecessary visual clutter.
+- [ ] Choose a consistent color palette and font style.
+- [ ] Understand why every visual should answer a meaningful question.
+B. Improve your existing dashboard
+Open your Day 44 project and save a separate copy:
+
+Day45_Professional_Dashboard_StudentName.pbix
+- [ ] Review all existing report pages.
+- [ ] Align charts, cards and slicers.
+- [ ] Use consistent titles and font sizes.
+- [ ] Remove unnecessary visual elements.
+- [ ] Add meaningful page titles.
+- [ ] Apply a consistent theme.
+- [ ] Ensure the dashboard works on different screen sizes where practical.
+C. Create professional KPI cards
+Create the following KPIs:
+- [ ] Total Students
+- [ ] Total Enrollments
+- [ ] Average Marks
+- [ ] Pass Percentage
+- [ ] Average Attendance
+- [ ] Fee-Paid Enrollment Percentage
+- [ ] Use suitable number formatting.
+- [ ] Apply conditional formatting where appropriate.
+- [ ] Add meaningful labels and descriptions.
+- [ ] Ensure each KPI responds correctly to report filters.
+D. Practice data storytelling
+Create a report page named Business_Insights.
+
+Answer these questions using your dataset:
+- [ ] Which course has the highest average marks?
+- [ ] Which course has the highest enrollment?
+- [ ] What percentage of enrollment records have a passing result?
+- [ ] Which city has the highest number of students?
+- [ ] Is attendance associated with better academic performance?
+- [ ] How many students have low attendance?
+- [ ] What percentage of enrollment records have paid fees?
+For every question:
+- [ ] Create an appropriate visualization.
+- [ ] Write a short observation.
+- [ ] Explain what the result means.
+- [ ] Avoid claiming that one factor causes another unless the data supports it.
+E. Advanced report formatting
+- [ ] Apply conditional formatting to a student performance table.
+- [ ] Use data bars or background colors to highlight marks.
+- [ ] Configure chart titles and data labels.
+- [ ] Use consistent decimal places.
+- [ ] Add useful tooltips.
+- [ ] Organize report pages in a logical order.
+- [ ] Add navigation buttons where appropriate.
+- [ ] Test slicers and interactions across the report.
+F. Introduction to Power BI Service
+- [ ] Understand the difference between Power BI Desktop and Power BI Service.
+- [ ] Sign in to Power BI Service using an eligible account.
+- [ ] Understand workspaces, reports, dashboards and semantic models.
+- [ ] Publish your report from Power BI Desktop if your account supports it.
+- [ ] Locate the published report in your workspace.
+- [ ] Explore available sharing and export options.
+- [ ] Understand scheduled refresh and its requirements.
+- [ ] Learn the difference between Import and DirectQuery modes.
+Important: Publishing and sharing capabilities depend on your Power BI account and licensing. Do not publish personal or confidential student information publicly. If you cannot access Power BI Service, complete this section as a research exercise and document the limitation.
+G. Mini-project — Professional Student Analytics Dashboard
+Build a polished dashboard containing:
+
+Page 1: Executive Overview
+- [ ] Six KPI cards.
+- [ ] Enrollment by course.
+- [ ] Student distribution by city.
+- [ ] Performance status distribution.
+Page 2: Academic Performance
+- [ ] Average marks by course.
+- [ ] Attendance analysis.
+- [ ] Marks distribution.
+- [ ] Student performance table.
+Page 3: Fee Analysis
+- [ ] Paid and unpaid enrollment records.
+- [ ] Fee status distribution.
+- [ ] Fee status by course.
+- [ ] Fee-related KPIs.
+Page 4: Business Insights
+- [ ] At least five analytical observations.
+- [ ] Supporting visualizations.
+- [ ] A short executive summary.
+- [ ] Clear recommendations based on the findings.
+Final requirements
+- [ ] Consistent theme and layout.
+- [ ] At least six KPI cards.
+- [ ] At least eight meaningful visualizations across the report.
+- [ ] Working slicers and navigation.
+- [ ] Clear analytical observations.
+- [ ] Publish the report if your account permits it.
